@@ -1,1 +1,3 @@
-Welcome to the java-racingcar-8 wiki!
+# 우아한테크코스 8기 백엔드 과정
+## 프리코스 2주차 미션 `자동차 경주`
+에 관련된 문서를 모아 놓은 wiki입니다.
