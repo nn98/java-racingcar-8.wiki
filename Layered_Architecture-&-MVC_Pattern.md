@@ -24,3 +24,14 @@
 ---
 
 - 고심은 할만큼 했으니 자료를 탐색해보자
+- [[Architecture] Layered Architecture(feat. MVC 패턴)](https://gnuoyus.tistory.com/70) 
+  - 아니 여기서 갑자기 테코톡이
+- 위 아티클의 핵심을 요약하면 
+> `Layered Architecture는 관심사를 분리해서 Layer들로 나누고  
+> Layer 내부에 관련되거나 유사한 구성요소들을 배치함으로써  
+> Layer간의 종속성을 저하시켜 Layer의 격리를 통한 이점을 만들어내는 Architecture이다.
+> 그리고,
+> Layer의 내부의 구성 요소가 되는 것이 MVC 패턴이다. 
+- 대충 고민의 방향성은 틀리지 않았다 정도로 정신승리를 할 수 있겠다.
+
+--- 
